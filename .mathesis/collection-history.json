@@ -17,6 +17,9 @@
     "versions/v2/manuscript/kmvq31-sl3-obstruction/verify_siblings.py": "f7e62d5555cfcc96ea8e1ddcece8e0dd4f567d66ecbe7a74e111b1e18ad3c915",
     "versions/v2/paper.json": "32604ebf6ced98fd1f4c8e0e04f9b321bf255b456f986ba41007598071641575",
     "versions/v2/paper.pdf": "ca782a8ae13d0ed127005ac496b1ea27e9d89b8e5272471597ab9a30d0f95ff7",
+    "versions/v2/publication/paper.json": "cd18d5a62780c9d222749ac0fcf25d108d62b5f82f8ed5742479df091b395b28",
+    "versions/v2/publication/paper.pdf": "ca782a8ae13d0ed127005ac496b1ea27e9d89b8e5272471597ab9a30d0f95ff7",
+    "versions/v2/publication/source.archive": "82a80ae1f631b524c826460904f6274a15763516fc59277dea73f95c1234bf2e",
     "versions/v2/source.archive": "82a80ae1f631b524c826460904f6274a15763516fc59277dea73f95c1234bf2e"
   },
   "source_commit": "78d7593825add394c3372c3876312b92c6b4befe",
