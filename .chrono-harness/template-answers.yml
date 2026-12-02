@@ -77,7 +77,7 @@ native_check_keep_seconds: 0
 project_guide: ''
 publisher_workflow: Release
 release_plan: {}
-repository: "mathesis-papers/10.5281-zenodo.23957572"
+repository: "mathesis-papers/10.5281-zenodo.23957572-a-negative-answer-to-question-31-section-2-2-5-page-24-arxiv-2610-22248v1"
 required_check: Check
 roadmap_actions_lock: false
 strict_host_adapters: {}
