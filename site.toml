@@ -1,6 +1,6 @@
 [site]
 repo = "mathesis-papers/10.5281-zenodo.23957572"
-base_url = "https://papers.trureturing.org/10.5281-zenodo.23957572/"
+base_url = "https://papers.trureturing.org/10.5281-zenodo.23957572-a-negative-answer-to-question-31-section-2-2-5-page-24-arxiv-2610-22248v1/"
 post_build = ["bash", "-c", '''if [ -f docs/layer-mathesis/mathesis ]; then exec bash docs/layer-mathesis/mathesis site; else printf '%s\n' 'Mathesis post-build skipped: layer launcher is absent from repository being built'; fi''']
 languages = ["zh", "en"]
 [site.title]

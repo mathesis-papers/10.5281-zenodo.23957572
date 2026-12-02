@@ -41,15 +41,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/10.5281-zenodo.23957572/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.23957572-a-negative-answer-to-question-31-section-2-2-5-page-24-arxiv-2610-22248v1/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23957572/kmvq31-sl3-obstruction/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23957572/kmvq31-sl3-obstruction/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23957572-a-negative-answer-to-question-31-section-2-2-5-page-24-arxiv-2610-22248v1/kmvq31-sl3-obstruction/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23957572-a-negative-answer-to-question-31-section-2-2-5-page-24-arxiv-2610-22248v1/kmvq31-sl3-obstruction/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/10.5281-zenodo.23957572/kmvq31-sl3-obstruction/slides/) ([sources](books/kmvq31-sl3-obstruction/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23957572/kmvq31-sl3-obstruction/films/) ([sources](books/kmvq31-sl3-obstruction/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.23957572-a-negative-answer-to-question-31-section-2-2-5-page-24-arxiv-2610-22248v1/kmvq31-sl3-obstruction/slides/) ([sources](books/kmvq31-sl3-obstruction/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23957572-a-negative-answer-to-question-31-section-2-2-5-page-24-arxiv-2610-22248v1/kmvq31-sl3-obstruction/films/) ([sources](books/kmvq31-sl3-obstruction/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23957572/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23957572-a-negative-answer-to-question-31-section-2-2-5-page-24-arxiv-2610-22248v1/mathesis-materials.json).
 
 ## Book and formalization
 
